@@ -67,3 +67,9 @@ Formulā izmantotie mainīgie ir norādīti tabulā.
 | Liela vērtību kopa  | 100         | 75                | 100 - 75  | 25                   |
 
 Secinājums: Formulas testēšana pirms koda izstrādes palīdz laikus novērst loģikas kļūdas un garantē precīzu rezultātu.
+
+## Skaitļu duelītis
+
+### Palaid programmu ar komandu: rezultats = (speks ** 2) * veiksme + spēks
+
+### Darba vietu iekārtoju ergonomiski: Sēžu ar taisnu muguru, novietoju ekrānu apmēram acu augstumā un vismaz 30cm nost no manām acīm, lai nebojātu sev acis, noņemu nost visu, ko nevajag no galda un daru darbu.
