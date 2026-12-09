@@ -73,3 +73,8 @@ Secinājums: Formulas testēšana pirms koda izstrādes palīdz laikus novērst 
 ### Palaid programmu ar komandu: rezultats = (speks ** 2) * veiksme + spēks
 
 ### Darba vietu iekārtoju ergonomiski: Sēžu ar taisnu muguru, novietoju ekrānu apmēram acu augstumā un vismaz 30cm nost no manām acīm, lai nebojātu sev acis, noņemu nost visu, ko nevajag no galda un daru darbu.
+
+
+## Piezīmes
+
+### 3.1 Zarošanās
