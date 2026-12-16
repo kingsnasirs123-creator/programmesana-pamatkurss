@@ -78,3 +78,8 @@ Secinājums: Formulas testēšana pirms koda izstrādes palīdz laikus novērst 
 ## Piezīmes
 
 ### 3.1 Zarošanās
+
+### 3.2 Loģiskie operatori
+
+Kodā ar ligzdotiem `if` pirmo reizi izveidotos divus ligzdotus nosacījumus, ko pēc tam varēja aizstāt ar `and`; kods kļuva par 1 rindu īsāks.
+Ligzdots `if` ir sliktāks par `and`, jo tas padara kodu garāku un grūtāk lasāmu.
